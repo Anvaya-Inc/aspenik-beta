@@ -1,0 +1,13 @@
+name: Feedback or idea
+description: Something confusing, missing or great.
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: "**Please don't paste private messages or other people's details.**"
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+    validations:
+      required: true

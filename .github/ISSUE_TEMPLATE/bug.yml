@@ -1,0 +1,31 @@
+name: Bug report
+description: Something didn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! **Never paste private messages, recovery words, keys or other people's details here.** Issues are public.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open a group\n2. ..."
+  - type: textarea
+    id: details
+    attributes:
+      label: Details from the app
+      description: Your Devices → Health → Copy details, then paste here. It contains no messages or keys.
+      render: json
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M2, macOS 15.1
