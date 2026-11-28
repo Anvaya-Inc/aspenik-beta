@@ -34,4 +34,8 @@ Aspenik delivers while it's running and your Mac is awake: keep it in the menu b
 
 ## Update
 
-Run the install command again.
+Run the install command again, or use **You › About & help › Update**.
+
+## Help
+
+Stuck? Email **support@aspenik.com**, or open an issue on this repo. Never send recovery words or keys.

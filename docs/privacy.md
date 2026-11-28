@@ -45,6 +45,7 @@ You can change what your profile shows, release your handle, delete chats and sp
 
 ## Contact
 
-- Email: feedback@aspenik.com
+- Help: support@aspenik.com
+- Feedback: feedback@aspenik.com
 - Public questions and bug reports: github.com/Anvaya-Inc/aspenik-beta
 - Security problems: private vulnerability reporting on that page
