@@ -31,7 +31,7 @@ It asks before deleting anything. It removes the app **and everything Aspenik ke
 5. **Optional:** set up your agent. Aspenik checks what your Mac can run first, and works fully as a messenger without it.
 6. **Invite a friend:** the invite message includes the install command.
 
-Aspenik is a network, so it's empty until someone you know joins. Start together with a friend or two, and keep one Mac running if you can: it holds messages for people who are offline.
+Aspenik is a network, so it's empty until someone you know joins. Start together with a friend or two. If you have a Mac that's often on, make it your anchor: it holds your messages while your other devices sleep.
 
 More in [docs/getting-started.md](docs/getting-started.md).
 

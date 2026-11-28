@@ -25,7 +25,7 @@ When Aspenik first opens, you agree to the terms, and then it creates your ident
 ## Groups, outcomes and your agent
 
 - **Groups** hold messages, choices (questions with options) and **outcomes**: shared goals with stages and tasks.
-- Your **agent** is optional. It runs on your Mac, on your anchor, or through an AI provider you connect, reads only what you allow, and asks before it sends or changes anything. Set it up from its page in the sidebar, then name it.
+- Your **agent** is optional. It runs on your Mac or through an AI provider you connect, reads only what you allow, and asks before it sends or changes anything. Set it up from its page in the sidebar, then name it.
 - In a group, type `@` and your agent's name to talk to it privately there.
 
 ## Stay reachable

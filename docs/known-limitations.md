@@ -5,7 +5,7 @@
 - **Not notarised by Apple**: install with the script, not by downloading the app.
 
 ## People, messages and voice
-- **It's a network.** Aspenik is empty until a friend joins. Start with someone you know, and keep one Mac running (an anchor) so messages wait for people who are offline.
+- **It's a network.** Aspenik is empty until a friend joins. Start with someone you know. Messages are delivered while both Macs are awake with Aspenik running; a Mac of yours that's often on can be your anchor and hold your messages while your other devices sleep.
 - **Voice messages** are up to 3 minutes. They travel like messages, so they reach contacts who aren't trusted too.
 - Contacts should run **the same or a newer beta**: older builds may not read newer messages.
 
@@ -17,10 +17,7 @@
 
 ## Your agent
 - **Optional.** Aspenik works fully as a messenger without it.
-- **Where it runs:**
-  - on your Mac (16 GB of memory or more recommended);
-  - on your anchor;
-  - through an AI provider you connect. What you send to a provider leaves your Mac and follows the provider's terms.
+- **Where it runs:** on your Mac (16 GB of memory or more recommended), or through an AI provider you connect. Running it on your anchor for your other Macs comes later. What you send to a provider leaves your Mac and follows the provider's terms.
 - **It can be wrong.** Check what it suggests. It asks before it sends anything for you, except where you've allowed it.
 - **Documents:** it reads common formats (text, PDF, office documents). Very large files may be read only in part.
 
