@@ -40,6 +40,7 @@ More in [docs/getting-started.md](docs/getting-started.md).
 - [Report a bug](../../issues/new?template=bug.yml) or [share feedback](../../issues/new?template=feedback.yml).
 - **Never paste private messages, recovery words, keys or other people's details into an issue.** Issues are public.
 - In the app, **You › About & help** has the same links, and **Your Devices → Copy details** gives safe diagnostics to paste.
+- **Rather not use GitHub, or it's private?** Email **feedback@aspenik.com**. Email isn't end-to-end encrypted, so still leave out recovery words and keys.
 - **Security problems:** report them privately with **Report a vulnerability** on the [Security tab](../../security), not in an issue.
 
 ## What to expect

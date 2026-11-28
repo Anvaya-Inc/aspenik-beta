@@ -3,6 +3,9 @@ contact_links:
   - name: Report a security problem privately
     url: https://github.com/Anvaya-Inc/aspenik-beta/security/advisories/new
     about: Please don't open a public issue for security problems.
+  - name: Send feedback privately by email
+    url: mailto:feedback@aspenik.com
+    about: If you'd rather not post in public, or don't have a GitHub account.
   - name: Getting started guide
     url: https://github.com/Anvaya-Inc/aspenik-beta/blob/main/docs/getting-started.md
     about: Install, recovery words, finding people, calls and your agent.
