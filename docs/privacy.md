@@ -1,6 +1,6 @@
 # Privacy notice
 
-Aspenik beta · version 1 · 27 November 2026
+Aspenik beta · version 2 · 28 November 2026
 
 **The short version:** your messages, files, contacts and agent live on your devices. We don't have them, can't read them, and don't collect analytics.
 
@@ -16,6 +16,16 @@ Aspenik beta · version 1 · 27 November 2026
 - **Relays:** encrypted traffic between devices that can't reach each other directly, and IP addresses. They can't read the traffic.
 - **Name server:** your handle and the public key it points to are published so people can find you. Availability checks and claims are rate limited by IP address.
 - **Person check:** a page run with Cloudflare Turnstile, which sees what any web page sees (such as your IP address and browser) to tell people from bots. We keep nothing from it beyond a signed pass on your device.
+
+## Who sees your network address
+
+Your network address (IP address) can show roughly where you are and which network you're on.
+
+- **Trusted contacts.** When you and a contact both mark each other as trusted, your devices connect directly for messages, files and calls. Each side then sees the other's network address. Your own linked devices connect the same way.
+- **Group calls.** When you join a call in a group or channel, the members who join that same call see your network address. People who don't join the call don't.
+- **Everyone else** (acquaintances, strangers and group members you don't call with) reaches you only through a relay and never sees your address.
+- You can turn direct connections off for this Mac in Your Devices. Then files and calls stop working, and messages go through the relay.
+- Aspenik never opens ports on your router.
 
 ## What we don't do
 
