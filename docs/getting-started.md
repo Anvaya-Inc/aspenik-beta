@@ -8,7 +8,7 @@ curl -fsSL https://raw.githubusercontent.com/Anvaya-Inc/aspenik-beta/main/instal
 
 ## Your identity and recovery kit
 
-When Aspenik first opens, it creates your identity on this Mac and shows **24 recovery words**. Write them down or save the recovery kit somewhere only you can reach. If this Mac is lost and you have no other device linked, those words are the only way back in.
+When Aspenik first opens, you agree to the terms, confirm you're a person (a short check in your browser, once), and then it creates your identity on this Mac and shows **24 recovery words**. Print them, or save them as a PDF kept offline (for example on a USB stick), or write them down. If this Mac is lost and you have no other device linked, those words are the only way back in.
 
 ## Find people
 
@@ -24,7 +24,7 @@ When Aspenik first opens, it creates your identity on this Mac and shows **24 re
 
 ## Stay reachable
 
-Aspenik delivers while your Mac is on. If you have a second Mac that's often on, make it your **anchor** (Your Devices) to hold messages while you're away.
+Aspenik delivers while it's running and your Mac is awake: keep it in the menu bar and open at login (both on by default). Quiet hours are optional, in Your Devices. If you have a second Mac that's often on, make it your **anchor** (Your Devices) to hold messages while you're away.
 
 ## Update
 

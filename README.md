@@ -12,14 +12,24 @@ curl -fsSL https://raw.githubusercontent.com/Anvaya-Inc/aspenik-beta/main/instal
 
 Run the same command again to update. Read [`install.sh`](install.sh) first if you like: it downloads the latest release over HTTPS, checks its SHA-256, replaces `/Applications/Aspenik.app` and opens it. It never touches your identity, contacts or messages (`~/Aspenik` and your Keychain).
 
-The beta isn't notarised by Apple yet. That's why it installs with a script rather than a download.
+The beta isn't notarised by Apple yet. That's why it installs with a script rather than a download. In the app, **You › About & help › Check for updates** runs the same command for you.
+
+## Uninstall
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Anvaya-Inc/aspenik-beta/main/uninstall.sh | bash
+```
+
+It asks before deleting anything. It removes the app **and everything Aspenik keeps on this Mac**: your identity, messages and files here, downloaded AI models, Keychain keys and the login item. Your other devices aren't affected, and your 24 recovery words bring your identity back on any Mac.
 
 ## First steps
 
-1. **Create your identity.** Then save your **recovery kit** somewhere safe. Nobody, including us, can recover your account without it.
-2. **Pick a handle**, like `sunny-crane-52.aspenik.id`, so friends can find you.
-3. **Invite a friend** or knock on theirs.
-4. **Optional:** set up your agent. It runs a model on your Mac; Aspenik checks what your Mac can run first.
+1. **Agree to the terms** and **confirm you're a person** (a short check in your browser, once).
+2. **Create your identity** and save your **24 recovery words**: print them or save them as a PDF kept offline. Nobody, including us, can recover your identity without them.
+3. **Stay reachable:** keep Aspenik in the menu bar and allow notifications.
+4. **Pick a handle**, like `sunny-crane-52.aspenik.id`, so friends can find you.
+5. **Optional:** set up your agent. Aspenik checks what your Mac can run first, and works fully as a messenger without it.
+6. **Invite a friend:** the invite message includes the install command.
 
 More in [docs/getting-started.md](docs/getting-started.md).
 
@@ -27,9 +37,9 @@ More in [docs/getting-started.md](docs/getting-started.md).
 
 - [Report a bug](../../issues/new?template=bug.yml) or [share feedback](../../issues/new?template=feedback.yml).
 - **Never paste private messages, recovery words, keys or other people's details into an issue.** Issues are public.
-- In the app, **Your Devices → Copy details** gives safe diagnostics to paste.
+- In the app, **You › About & help** has the same links, and **Your Devices → Copy details** gives safe diagnostics to paste.
 
 ## What to expect
 
 - It's a beta: things will break, and builds come often.
-- [Known limitations](docs/known-limitations.md) · [Privacy](docs/privacy.md) · [Beta terms](docs/beta-terms.md)
+- [Known limitations](docs/known-limitations.md) · [Licence (EULA)](docs/eula.md) · [Terms of Use](docs/terms.md) · [Privacy](docs/privacy.md)
