@@ -24,12 +24,14 @@ It asks before deleting anything. It removes the app **and everything Aspenik ke
 
 ## First steps
 
-1. **Agree to the terms** and **confirm you're a person** (a short check in your browser, once).
+1. **Agree to the terms.**
 2. **Create your identity** and save your **24 recovery words**: print them or save them as a PDF kept offline. Nobody, including us, can recover your identity without them.
 3. **Stay reachable:** keep Aspenik in the menu bar and allow notifications.
 4. **Pick a handle**, like `sunny-crane-52.aspenik.id`, so friends can find you.
 5. **Optional:** set up your agent. Aspenik checks what your Mac can run first, and works fully as a messenger without it.
 6. **Invite a friend:** the invite message includes the install command.
+
+Aspenik is a network, so it's empty until someone you know joins. Start together with a friend or two, and keep one Mac running if you can: it holds messages for people who are offline.
 
 More in [docs/getting-started.md](docs/getting-started.md).
 
@@ -38,6 +40,7 @@ More in [docs/getting-started.md](docs/getting-started.md).
 - [Report a bug](../../issues/new?template=bug.yml) or [share feedback](../../issues/new?template=feedback.yml).
 - **Never paste private messages, recovery words, keys or other people's details into an issue.** Issues are public.
 - In the app, **You › About & help** has the same links, and **Your Devices → Copy details** gives safe diagnostics to paste.
+- **Security problems:** report them privately with **Report a vulnerability** on the [Security tab](../../security), not in an issue.
 
 ## What to expect
 

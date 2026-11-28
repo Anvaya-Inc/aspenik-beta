@@ -6,6 +6,32 @@ body:
     attributes:
       value: |
         Thanks for testing! **Never paste private messages, recovery words, keys or other people's details here.** Issues are public.
+  - type: input
+    id: version
+    attributes:
+      label: Aspenik version
+      description: You › About & help, or Your Devices → Health.
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Install or update
+        - Identity, recovery words or linked devices
+        - Knocks, invites or contacts
+        - Messages or groups
+        - Files
+        - Calls, group calls or meetings
+        - Voice
+        - Agent
+        - AgenticOne
+        - Work Enclaves
+        - Something else
+    validations:
+      required: true
   - type: textarea
     id: what
     attributes:
@@ -18,14 +44,24 @@ body:
     attributes:
       label: Steps to reproduce
       placeholder: "1. Open a group\n2. ..."
+  - type: dropdown
+    id: how-often
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+  - type: input
+    id: mac
+    attributes:
+      label: Mac, memory and macOS version
+      placeholder: MacBook Air M2, 16 GB, macOS 15.1
+    validations:
+      required: true
   - type: textarea
     id: details
     attributes:
       label: Details from the app
       description: Your Devices → Health → Copy details, then paste here. It contains no messages or keys.
       render: json
-  - type: input
-    id: mac
-    attributes:
-      label: Mac and macOS version
-      placeholder: MacBook Air M2, macOS 15.1
