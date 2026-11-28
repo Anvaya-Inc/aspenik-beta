@@ -50,8 +50,10 @@ if pgrep -xq aspenik-desktop; then
   pgrep -xq aspenik-desktop && die "Aspenik is still running; quit it (⌘Q) and run this again"
 fi
 
-rm -rf "${dest}/Aspenik.app"
-ditto "${tmp}/app/Aspenik.app" "${dest}/Aspenik.app"
+# Replace the app's contents in place, keeping its folder: deleting and
+# copying a new one makes macOS list Aspenik twice in the Dock's recent apps.
+mkdir -p "${dest}/Aspenik.app"
+rsync -a --delete "${tmp}/app/Aspenik.app/" "${dest}/Aspenik.app/"
 xattr -dr com.apple.quarantine "${dest}/Aspenik.app" 2>/dev/null || true
 
 version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "${dest}/Aspenik.app/Contents/Info.plist")"
